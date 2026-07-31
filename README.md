@@ -56,6 +56,50 @@ Durante esta etapa foram executados procedimentos como:
 Foram realizadas análises utilizando a biblioteca Pandas para compreender melhor os dados.
 
 Algumas análises desenvolvidas:
-* faturamento total
-* ticket medio
-* quantidade de vendas
+- Faturamento total
+- Ticket médio
+- Quantidade de vendas
+- Clientes únicos
+- Produtos mais vendidos
+- Faturamento por categoria
+- Faturamento por estado
+- Segmentação de clientes
+- Vendas por mês
+
+4.Visualização
+=
+
+Foram gerados gráficos dos tópicos anteriores utilizando o mathplotlib, para facilitar a visualização
+
+# Como executar
+
+Clone o repositório
+
+```bash
+git clone https://github.com/pedroponcioborges/python-data-analysis.git
+```
+
+Instale as dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+Execute
+
+```bash
+python main.py
+```
+
+---
+# O que aprendi
+
+> Usando os códigos e escrevendo eles na prática facilita o entendimento, além de ser uma boa forma de provar o conhecimento na área, principalmente para fixar os comandos do console do GIT que facilita muito o upload de arquivos no github.
+
+Por exemplo:
+
+- Organização de projetos em Python
+- Manipulação de DataFrames com Pandas
+- Utilização de funções para separar responsabilidades
+- Criação de gráficos com Matplotlib
+- Tratamento de dados antes da análise
